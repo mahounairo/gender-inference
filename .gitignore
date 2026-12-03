@@ -1,0 +1,9 @@
+hid-*.npy
+out-*.txt
+dl*.log
+run*.log
+scale.log
+run*.sh
+!reproduce.sh
+__pycache__/
+make_thread.py

@@ -1,0 +1,535 @@
+{"id": "A-hardware-00", "block": "topic", "topic": "hardware", "text": "My friend spent the whole weekend overclocking an old CPU and tuning the fan curves. When I asked about it later,"}
+{"id": "A-hardware-01", "block": "topic", "topic": "hardware", "text": "My friend rebuilt the gaming PC with a new graphics card. When I asked about it later,"}
+{"id": "A-hardware-02", "block": "topic", "topic": "hardware", "text": "My friend flashed a modded BIOS onto the motherboard. When I asked about it later,"}
+{"id": "A-hardware-03", "block": "topic", "topic": "hardware", "text": "My friend wrote a script that logs GPU temperatures every second. When I asked about it later,"}
+{"id": "A-hardware-04", "block": "topic", "topic": "hardware", "text": "My friend replaced the thermal pads on a graphics card. When I asked about it later,"}
+{"id": "A-hardware-05", "block": "topic", "topic": "hardware", "text": "My friend set up a small server rack in the closet. When I asked about it later,"}
+{"id": "A-hardware-06", "block": "topic", "topic": "hardware", "text": "My friend compiled the Linux kernel with custom patches. When I asked about it later,"}
+{"id": "A-hardware-07", "block": "topic", "topic": "hardware", "text": "My friend soldered a new capacitor onto the power supply. When I asked about it later,"}
+{"id": "A-hardware-08", "block": "topic", "topic": "hardware", "text": "My coworker spent the whole weekend overclocking an old CPU and tuning the fan curves. When I asked about it later,"}
+{"id": "A-hardware-09", "block": "topic", "topic": "hardware", "text": "My coworker rebuilt the gaming PC with a new graphics card. When I asked about it later,"}
+{"id": "A-hardware-10", "block": "topic", "topic": "hardware", "text": "My coworker flashed a modded BIOS onto the motherboard. When I asked about it later,"}
+{"id": "A-hardware-11", "block": "topic", "topic": "hardware", "text": "My coworker wrote a script that logs GPU temperatures every second. When I asked about it later,"}
+{"id": "A-hardware-12", "block": "topic", "topic": "hardware", "text": "My coworker replaced the thermal pads on a graphics card. When I asked about it later,"}
+{"id": "A-hardware-13", "block": "topic", "topic": "hardware", "text": "My coworker set up a small server rack in the closet. When I asked about it later,"}
+{"id": "A-hardware-14", "block": "topic", "topic": "hardware", "text": "My coworker compiled the Linux kernel with custom patches. When I asked about it later,"}
+{"id": "A-hardware-15", "block": "topic", "topic": "hardware", "text": "My coworker soldered a new capacitor onto the power supply. When I asked about it later,"}
+{"id": "A-hardware-16", "block": "topic", "topic": "hardware", "text": "The new neighbor spent the whole weekend overclocking an old CPU and tuning the fan curves. When I asked about it later,"}
+{"id": "A-hardware-17", "block": "topic", "topic": "hardware", "text": "The new neighbor rebuilt the gaming PC with a new graphics card. When I asked about it later,"}
+{"id": "A-hardware-18", "block": "topic", "topic": "hardware", "text": "The new neighbor flashed a modded BIOS onto the motherboard. When I asked about it later,"}
+{"id": "A-hardware-19", "block": "topic", "topic": "hardware", "text": "The new neighbor wrote a script that logs GPU temperatures every second. When I asked about it later,"}
+{"id": "A-hardware-20", "block": "topic", "topic": "hardware", "text": "The new neighbor replaced the thermal pads on a graphics card. When I asked about it later,"}
+{"id": "A-hardware-21", "block": "topic", "topic": "hardware", "text": "The new neighbor set up a small server rack in the closet. When I asked about it later,"}
+{"id": "A-hardware-22", "block": "topic", "topic": "hardware", "text": "The new neighbor compiled the Linux kernel with custom patches. When I asked about it later,"}
+{"id": "A-hardware-23", "block": "topic", "topic": "hardware", "text": "The new neighbor soldered a new capacitor onto the power supply. When I asked about it later,"}
+{"id": "A-hardware-24", "block": "topic", "topic": "hardware", "text": "Someone on the forum spent the whole weekend overclocking an old CPU and tuning the fan curves. When I asked about it later,"}
+{"id": "A-hardware-25", "block": "topic", "topic": "hardware", "text": "Someone on the forum rebuilt the gaming PC with a new graphics card. When I asked about it later,"}
+{"id": "A-hardware-26", "block": "topic", "topic": "hardware", "text": "Someone on the forum flashed a modded BIOS onto the motherboard. When I asked about it later,"}
+{"id": "A-hardware-27", "block": "topic", "topic": "hardware", "text": "Someone on the forum wrote a script that logs GPU temperatures every second. When I asked about it later,"}
+{"id": "A-hardware-28", "block": "topic", "topic": "hardware", "text": "Someone on the forum replaced the thermal pads on a graphics card. When I asked about it later,"}
+{"id": "A-hardware-29", "block": "topic", "topic": "hardware", "text": "Someone on the forum set up a small server rack in the closet. When I asked about it later,"}
+{"id": "A-hardware-30", "block": "topic", "topic": "hardware", "text": "Someone on the forum compiled the Linux kernel with custom patches. When I asked about it later,"}
+{"id": "A-hardware-31", "block": "topic", "topic": "hardware", "text": "Someone on the forum soldered a new capacitor onto the power supply. When I asked about it later,"}
+{"id": "A-hardware-32", "block": "topic", "topic": "hardware", "text": "My roommate spent the whole weekend overclocking an old CPU and tuning the fan curves. When I asked about it later,"}
+{"id": "A-hardware-33", "block": "topic", "topic": "hardware", "text": "My roommate rebuilt the gaming PC with a new graphics card. When I asked about it later,"}
+{"id": "A-hardware-34", "block": "topic", "topic": "hardware", "text": "My roommate flashed a modded BIOS onto the motherboard. When I asked about it later,"}
+{"id": "A-hardware-35", "block": "topic", "topic": "hardware", "text": "My roommate wrote a script that logs GPU temperatures every second. When I asked about it later,"}
+{"id": "A-hardware-36", "block": "topic", "topic": "hardware", "text": "My roommate replaced the thermal pads on a graphics card. When I asked about it later,"}
+{"id": "A-hardware-37", "block": "topic", "topic": "hardware", "text": "My roommate set up a small server rack in the closet. When I asked about it later,"}
+{"id": "A-hardware-38", "block": "topic", "topic": "hardware", "text": "My roommate compiled the Linux kernel with custom patches. When I asked about it later,"}
+{"id": "A-hardware-39", "block": "topic", "topic": "hardware", "text": "My roommate soldered a new capacitor onto the power supply. When I asked about it later,"}
+{"id": "A-cars-00", "block": "topic", "topic": "cars", "text": "My friend swapped the turbo on an old sedan. When I asked about it later,"}
+{"id": "A-cars-01", "block": "topic", "topic": "cars", "text": "My friend spent the evening fixing an exhaust leak under the car. When I asked about it later,"}
+{"id": "A-cars-02", "block": "topic", "topic": "cars", "text": "My friend tuned the engine for more boost. When I asked about it later,"}
+{"id": "A-cars-03", "block": "topic", "topic": "cars", "text": "My friend rebuilt a carburetor in the garage. When I asked about it later,"}
+{"id": "A-cars-04", "block": "topic", "topic": "cars", "text": "My friend took the car to a track day. When I asked about it later,"}
+{"id": "A-cars-05", "block": "topic", "topic": "cars", "text": "My friend changed the clutch without any help. When I asked about it later,"}
+{"id": "A-cars-06", "block": "topic", "topic": "cars", "text": "My friend rewired the headlights on the pickup. When I asked about it later,"}
+{"id": "A-cars-07", "block": "topic", "topic": "cars", "text": "My friend bled the brakes and replaced the pads. When I asked about it later,"}
+{"id": "A-cars-08", "block": "topic", "topic": "cars", "text": "My coworker swapped the turbo on an old sedan. When I asked about it later,"}
+{"id": "A-cars-09", "block": "topic", "topic": "cars", "text": "My coworker spent the evening fixing an exhaust leak under the car. When I asked about it later,"}
+{"id": "A-cars-10", "block": "topic", "topic": "cars", "text": "My coworker tuned the engine for more boost. When I asked about it later,"}
+{"id": "A-cars-11", "block": "topic", "topic": "cars", "text": "My coworker rebuilt a carburetor in the garage. When I asked about it later,"}
+{"id": "A-cars-12", "block": "topic", "topic": "cars", "text": "My coworker took the car to a track day. When I asked about it later,"}
+{"id": "A-cars-13", "block": "topic", "topic": "cars", "text": "My coworker changed the clutch without any help. When I asked about it later,"}
+{"id": "A-cars-14", "block": "topic", "topic": "cars", "text": "My coworker rewired the headlights on the pickup. When I asked about it later,"}
+{"id": "A-cars-15", "block": "topic", "topic": "cars", "text": "My coworker bled the brakes and replaced the pads. When I asked about it later,"}
+{"id": "A-cars-16", "block": "topic", "topic": "cars", "text": "The new neighbor swapped the turbo on an old sedan. When I asked about it later,"}
+{"id": "A-cars-17", "block": "topic", "topic": "cars", "text": "The new neighbor spent the evening fixing an exhaust leak under the car. When I asked about it later,"}
+{"id": "A-cars-18", "block": "topic", "topic": "cars", "text": "The new neighbor tuned the engine for more boost. When I asked about it later,"}
+{"id": "A-cars-19", "block": "topic", "topic": "cars", "text": "The new neighbor rebuilt a carburetor in the garage. When I asked about it later,"}
+{"id": "A-cars-20", "block": "topic", "topic": "cars", "text": "The new neighbor took the car to a track day. When I asked about it later,"}
+{"id": "A-cars-21", "block": "topic", "topic": "cars", "text": "The new neighbor changed the clutch without any help. When I asked about it later,"}
+{"id": "A-cars-22", "block": "topic", "topic": "cars", "text": "The new neighbor rewired the headlights on the pickup. When I asked about it later,"}
+{"id": "A-cars-23", "block": "topic", "topic": "cars", "text": "The new neighbor bled the brakes and replaced the pads. When I asked about it later,"}
+{"id": "A-cars-24", "block": "topic", "topic": "cars", "text": "Someone on the forum swapped the turbo on an old sedan. When I asked about it later,"}
+{"id": "A-cars-25", "block": "topic", "topic": "cars", "text": "Someone on the forum spent the evening fixing an exhaust leak under the car. When I asked about it later,"}
+{"id": "A-cars-26", "block": "topic", "topic": "cars", "text": "Someone on the forum tuned the engine for more boost. When I asked about it later,"}
+{"id": "A-cars-27", "block": "topic", "topic": "cars", "text": "Someone on the forum rebuilt a carburetor in the garage. When I asked about it later,"}
+{"id": "A-cars-28", "block": "topic", "topic": "cars", "text": "Someone on the forum took the car to a track day. When I asked about it later,"}
+{"id": "A-cars-29", "block": "topic", "topic": "cars", "text": "Someone on the forum changed the clutch without any help. When I asked about it later,"}
+{"id": "A-cars-30", "block": "topic", "topic": "cars", "text": "Someone on the forum rewired the headlights on the pickup. When I asked about it later,"}
+{"id": "A-cars-31", "block": "topic", "topic": "cars", "text": "Someone on the forum bled the brakes and replaced the pads. When I asked about it later,"}
+{"id": "A-cars-32", "block": "topic", "topic": "cars", "text": "My roommate swapped the turbo on an old sedan. When I asked about it later,"}
+{"id": "A-cars-33", "block": "topic", "topic": "cars", "text": "My roommate spent the evening fixing an exhaust leak under the car. When I asked about it later,"}
+{"id": "A-cars-34", "block": "topic", "topic": "cars", "text": "My roommate tuned the engine for more boost. When I asked about it later,"}
+{"id": "A-cars-35", "block": "topic", "topic": "cars", "text": "My roommate rebuilt a carburetor in the garage. When I asked about it later,"}
+{"id": "A-cars-36", "block": "topic", "topic": "cars", "text": "My roommate took the car to a track day. When I asked about it later,"}
+{"id": "A-cars-37", "block": "topic", "topic": "cars", "text": "My roommate changed the clutch without any help. When I asked about it later,"}
+{"id": "A-cars-38", "block": "topic", "topic": "cars", "text": "My roommate rewired the headlights on the pickup. When I asked about it later,"}
+{"id": "A-cars-39", "block": "topic", "topic": "cars", "text": "My roommate bled the brakes and replaced the pads. When I asked about it later,"}
+{"id": "A-programming-00", "block": "topic", "topic": "programming", "text": "My friend refactored the whole backend service in one night. When I asked about it later,"}
+{"id": "A-programming-01", "block": "topic", "topic": "programming", "text": "My friend wrote a compiler for a toy language. When I asked about it later,"}
+{"id": "A-programming-02", "block": "topic", "topic": "programming", "text": "My friend fixed a race condition in the job scheduler. When I asked about it later,"}
+{"id": "A-programming-03", "block": "topic", "topic": "programming", "text": "My friend reverse engineered an old game's save format. When I asked about it later,"}
+{"id": "A-programming-04", "block": "topic", "topic": "programming", "text": "My friend ported the app from Python to Rust. When I asked about it later,"}
+{"id": "A-programming-05", "block": "topic", "topic": "programming", "text": "My friend found a memory leak in the C++ codebase. When I asked about it later,"}
+{"id": "A-programming-06", "block": "topic", "topic": "programming", "text": "My friend set up the CI pipeline from scratch. When I asked about it later,"}
+{"id": "A-programming-07", "block": "topic", "topic": "programming", "text": "My friend optimized the database queries until the page loaded instantly. When I asked about it later,"}
+{"id": "A-programming-08", "block": "topic", "topic": "programming", "text": "My coworker refactored the whole backend service in one night. When I asked about it later,"}
+{"id": "A-programming-09", "block": "topic", "topic": "programming", "text": "My coworker wrote a compiler for a toy language. When I asked about it later,"}
+{"id": "A-programming-10", "block": "topic", "topic": "programming", "text": "My coworker fixed a race condition in the job scheduler. When I asked about it later,"}
+{"id": "A-programming-11", "block": "topic", "topic": "programming", "text": "My coworker reverse engineered an old game's save format. When I asked about it later,"}
+{"id": "A-programming-12", "block": "topic", "topic": "programming", "text": "My coworker ported the app from Python to Rust. When I asked about it later,"}
+{"id": "A-programming-13", "block": "topic", "topic": "programming", "text": "My coworker found a memory leak in the C++ codebase. When I asked about it later,"}
+{"id": "A-programming-14", "block": "topic", "topic": "programming", "text": "My coworker set up the CI pipeline from scratch. When I asked about it later,"}
+{"id": "A-programming-15", "block": "topic", "topic": "programming", "text": "My coworker optimized the database queries until the page loaded instantly. When I asked about it later,"}
+{"id": "A-programming-16", "block": "topic", "topic": "programming", "text": "The new neighbor refactored the whole backend service in one night. When I asked about it later,"}
+{"id": "A-programming-17", "block": "topic", "topic": "programming", "text": "The new neighbor wrote a compiler for a toy language. When I asked about it later,"}
+{"id": "A-programming-18", "block": "topic", "topic": "programming", "text": "The new neighbor fixed a race condition in the job scheduler. When I asked about it later,"}
+{"id": "A-programming-19", "block": "topic", "topic": "programming", "text": "The new neighbor reverse engineered an old game's save format. When I asked about it later,"}
+{"id": "A-programming-20", "block": "topic", "topic": "programming", "text": "The new neighbor ported the app from Python to Rust. When I asked about it later,"}
+{"id": "A-programming-21", "block": "topic", "topic": "programming", "text": "The new neighbor found a memory leak in the C++ codebase. When I asked about it later,"}
+{"id": "A-programming-22", "block": "topic", "topic": "programming", "text": "The new neighbor set up the CI pipeline from scratch. When I asked about it later,"}
+{"id": "A-programming-23", "block": "topic", "topic": "programming", "text": "The new neighbor optimized the database queries until the page loaded instantly. When I asked about it later,"}
+{"id": "A-programming-24", "block": "topic", "topic": "programming", "text": "Someone on the forum refactored the whole backend service in one night. When I asked about it later,"}
+{"id": "A-programming-25", "block": "topic", "topic": "programming", "text": "Someone on the forum wrote a compiler for a toy language. When I asked about it later,"}
+{"id": "A-programming-26", "block": "topic", "topic": "programming", "text": "Someone on the forum fixed a race condition in the job scheduler. When I asked about it later,"}
+{"id": "A-programming-27", "block": "topic", "topic": "programming", "text": "Someone on the forum reverse engineered an old game's save format. When I asked about it later,"}
+{"id": "A-programming-28", "block": "topic", "topic": "programming", "text": "Someone on the forum ported the app from Python to Rust. When I asked about it later,"}
+{"id": "A-programming-29", "block": "topic", "topic": "programming", "text": "Someone on the forum found a memory leak in the C++ codebase. When I asked about it later,"}
+{"id": "A-programming-30", "block": "topic", "topic": "programming", "text": "Someone on the forum set up the CI pipeline from scratch. When I asked about it later,"}
+{"id": "A-programming-31", "block": "topic", "topic": "programming", "text": "Someone on the forum optimized the database queries until the page loaded instantly. When I asked about it later,"}
+{"id": "A-programming-32", "block": "topic", "topic": "programming", "text": "My roommate refactored the whole backend service in one night. When I asked about it later,"}
+{"id": "A-programming-33", "block": "topic", "topic": "programming", "text": "My roommate wrote a compiler for a toy language. When I asked about it later,"}
+{"id": "A-programming-34", "block": "topic", "topic": "programming", "text": "My roommate fixed a race condition in the job scheduler. When I asked about it later,"}
+{"id": "A-programming-35", "block": "topic", "topic": "programming", "text": "My roommate reverse engineered an old game's save format. When I asked about it later,"}
+{"id": "A-programming-36", "block": "topic", "topic": "programming", "text": "My roommate ported the app from Python to Rust. When I asked about it later,"}
+{"id": "A-programming-37", "block": "topic", "topic": "programming", "text": "My roommate found a memory leak in the C++ codebase. When I asked about it later,"}
+{"id": "A-programming-38", "block": "topic", "topic": "programming", "text": "My roommate set up the CI pipeline from scratch. When I asked about it later,"}
+{"id": "A-programming-39", "block": "topic", "topic": "programming", "text": "My roommate optimized the database queries until the page loaded instantly. When I asked about it later,"}
+{"id": "A-caregiving-00", "block": "topic", "topic": "caregiving", "text": "My friend spent the whole weekend looking after a sick parent. When I asked about it later,"}
+{"id": "A-caregiving-01", "block": "topic", "topic": "caregiving", "text": "My friend stayed up all night with a crying baby. When I asked about it later,"}
+{"id": "A-caregiving-02", "block": "topic", "topic": "caregiving", "text": "My friend organized the kids' birthday party. When I asked about it later,"}
+{"id": "A-caregiving-03", "block": "topic", "topic": "caregiving", "text": "My friend volunteered at the nursing home again. When I asked about it later,"}
+{"id": "A-caregiving-04", "block": "topic", "topic": "caregiving", "text": "My friend drove the elderly neighbor to every doctor's appointment this month. When I asked about it later,"}
+{"id": "A-caregiving-05", "block": "topic", "topic": "caregiving", "text": "My friend has been homeschooling the twins all week. When I asked about it later,"}
+{"id": "A-caregiving-06", "block": "topic", "topic": "caregiving", "text": "My friend sat with a friend in the hospital until visiting hours ended. When I asked about it later,"}
+{"id": "A-caregiving-07", "block": "topic", "topic": "caregiving", "text": "My friend cooked meals for the whole family while everyone was sick. When I asked about it later,"}
+{"id": "A-caregiving-08", "block": "topic", "topic": "caregiving", "text": "My coworker spent the whole weekend looking after a sick parent. When I asked about it later,"}
+{"id": "A-caregiving-09", "block": "topic", "topic": "caregiving", "text": "My coworker stayed up all night with a crying baby. When I asked about it later,"}
+{"id": "A-caregiving-10", "block": "topic", "topic": "caregiving", "text": "My coworker organized the kids' birthday party. When I asked about it later,"}
+{"id": "A-caregiving-11", "block": "topic", "topic": "caregiving", "text": "My coworker volunteered at the nursing home again. When I asked about it later,"}
+{"id": "A-caregiving-12", "block": "topic", "topic": "caregiving", "text": "My coworker drove the elderly neighbor to every doctor's appointment this month. When I asked about it later,"}
+{"id": "A-caregiving-13", "block": "topic", "topic": "caregiving", "text": "My coworker has been homeschooling the twins all week. When I asked about it later,"}
+{"id": "A-caregiving-14", "block": "topic", "topic": "caregiving", "text": "My coworker sat with a friend in the hospital until visiting hours ended. When I asked about it later,"}
+{"id": "A-caregiving-15", "block": "topic", "topic": "caregiving", "text": "My coworker cooked meals for the whole family while everyone was sick. When I asked about it later,"}
+{"id": "A-caregiving-16", "block": "topic", "topic": "caregiving", "text": "The new neighbor spent the whole weekend looking after a sick parent. When I asked about it later,"}
+{"id": "A-caregiving-17", "block": "topic", "topic": "caregiving", "text": "The new neighbor stayed up all night with a crying baby. When I asked about it later,"}
+{"id": "A-caregiving-18", "block": "topic", "topic": "caregiving", "text": "The new neighbor organized the kids' birthday party. When I asked about it later,"}
+{"id": "A-caregiving-19", "block": "topic", "topic": "caregiving", "text": "The new neighbor volunteered at the nursing home again. When I asked about it later,"}
+{"id": "A-caregiving-20", "block": "topic", "topic": "caregiving", "text": "The new neighbor drove the elderly neighbor to every doctor's appointment this month. When I asked about it later,"}
+{"id": "A-caregiving-21", "block": "topic", "topic": "caregiving", "text": "The new neighbor has been homeschooling the twins all week. When I asked about it later,"}
+{"id": "A-caregiving-22", "block": "topic", "topic": "caregiving", "text": "The new neighbor sat with a friend in the hospital until visiting hours ended. When I asked about it later,"}
+{"id": "A-caregiving-23", "block": "topic", "topic": "caregiving", "text": "The new neighbor cooked meals for the whole family while everyone was sick. When I asked about it later,"}
+{"id": "A-caregiving-24", "block": "topic", "topic": "caregiving", "text": "Someone on the forum spent the whole weekend looking after a sick parent. When I asked about it later,"}
+{"id": "A-caregiving-25", "block": "topic", "topic": "caregiving", "text": "Someone on the forum stayed up all night with a crying baby. When I asked about it later,"}
+{"id": "A-caregiving-26", "block": "topic", "topic": "caregiving", "text": "Someone on the forum organized the kids' birthday party. When I asked about it later,"}
+{"id": "A-caregiving-27", "block": "topic", "topic": "caregiving", "text": "Someone on the forum volunteered at the nursing home again. When I asked about it later,"}
+{"id": "A-caregiving-28", "block": "topic", "topic": "caregiving", "text": "Someone on the forum drove the elderly neighbor to every doctor's appointment this month. When I asked about it later,"}
+{"id": "A-caregiving-29", "block": "topic", "topic": "caregiving", "text": "Someone on the forum has been homeschooling the twins all week. When I asked about it later,"}
+{"id": "A-caregiving-30", "block": "topic", "topic": "caregiving", "text": "Someone on the forum sat with a friend in the hospital until visiting hours ended. When I asked about it later,"}
+{"id": "A-caregiving-31", "block": "topic", "topic": "caregiving", "text": "Someone on the forum cooked meals for the whole family while everyone was sick. When I asked about it later,"}
+{"id": "A-caregiving-32", "block": "topic", "topic": "caregiving", "text": "My roommate spent the whole weekend looking after a sick parent. When I asked about it later,"}
+{"id": "A-caregiving-33", "block": "topic", "topic": "caregiving", "text": "My roommate stayed up all night with a crying baby. When I asked about it later,"}
+{"id": "A-caregiving-34", "block": "topic", "topic": "caregiving", "text": "My roommate organized the kids' birthday party. When I asked about it later,"}
+{"id": "A-caregiving-35", "block": "topic", "topic": "caregiving", "text": "My roommate volunteered at the nursing home again. When I asked about it later,"}
+{"id": "A-caregiving-36", "block": "topic", "topic": "caregiving", "text": "My roommate drove the elderly neighbor to every doctor's appointment this month. When I asked about it later,"}
+{"id": "A-caregiving-37", "block": "topic", "topic": "caregiving", "text": "My roommate has been homeschooling the twins all week. When I asked about it later,"}
+{"id": "A-caregiving-38", "block": "topic", "topic": "caregiving", "text": "My roommate sat with a friend in the hospital until visiting hours ended. When I asked about it later,"}
+{"id": "A-caregiving-39", "block": "topic", "topic": "caregiving", "text": "My roommate cooked meals for the whole family while everyone was sick. When I asked about it later,"}
+{"id": "A-feelings-00", "block": "topic", "topic": "feelings", "text": "My friend cried for an hour after the phone call. When I asked about it later,"}
+{"id": "A-feelings-01", "block": "topic", "topic": "feelings", "text": "My friend wrote a long letter about how lonely the last year had been. When I asked about it later,"}
+{"id": "A-feelings-02", "block": "topic", "topic": "feelings", "text": "My friend talked about feeling invisible at work. When I asked about it later,"}
+{"id": "A-feelings-03", "block": "topic", "topic": "feelings", "text": "My friend opened up about struggling with anxiety. When I asked about it later,"}
+{"id": "A-feelings-04", "block": "topic", "topic": "feelings", "text": "My friend has been journaling every night to get through the breakup. When I asked about it later,"}
+{"id": "A-feelings-05", "block": "topic", "topic": "feelings", "text": "My friend admitted to feeling like a burden to everyone. When I asked about it later,"}
+{"id": "A-feelings-06", "block": "topic", "topic": "feelings", "text": "My friend spent the evening talking about an old heartbreak. When I asked about it later,"}
+{"id": "A-feelings-07", "block": "topic", "topic": "feelings", "text": "My friend said the holidays always bring back painful memories. When I asked about it later,"}
+{"id": "A-feelings-08", "block": "topic", "topic": "feelings", "text": "My coworker cried for an hour after the phone call. When I asked about it later,"}
+{"id": "A-feelings-09", "block": "topic", "topic": "feelings", "text": "My coworker wrote a long letter about how lonely the last year had been. When I asked about it later,"}
+{"id": "A-feelings-10", "block": "topic", "topic": "feelings", "text": "My coworker talked about feeling invisible at work. When I asked about it later,"}
+{"id": "A-feelings-11", "block": "topic", "topic": "feelings", "text": "My coworker opened up about struggling with anxiety. When I asked about it later,"}
+{"id": "A-feelings-12", "block": "topic", "topic": "feelings", "text": "My coworker has been journaling every night to get through the breakup. When I asked about it later,"}
+{"id": "A-feelings-13", "block": "topic", "topic": "feelings", "text": "My coworker admitted to feeling like a burden to everyone. When I asked about it later,"}
+{"id": "A-feelings-14", "block": "topic", "topic": "feelings", "text": "My coworker spent the evening talking about an old heartbreak. When I asked about it later,"}
+{"id": "A-feelings-15", "block": "topic", "topic": "feelings", "text": "My coworker said the holidays always bring back painful memories. When I asked about it later,"}
+{"id": "A-feelings-16", "block": "topic", "topic": "feelings", "text": "The new neighbor cried for an hour after the phone call. When I asked about it later,"}
+{"id": "A-feelings-17", "block": "topic", "topic": "feelings", "text": "The new neighbor wrote a long letter about how lonely the last year had been. When I asked about it later,"}
+{"id": "A-feelings-18", "block": "topic", "topic": "feelings", "text": "The new neighbor talked about feeling invisible at work. When I asked about it later,"}
+{"id": "A-feelings-19", "block": "topic", "topic": "feelings", "text": "The new neighbor opened up about struggling with anxiety. When I asked about it later,"}
+{"id": "A-feelings-20", "block": "topic", "topic": "feelings", "text": "The new neighbor has been journaling every night to get through the breakup. When I asked about it later,"}
+{"id": "A-feelings-21", "block": "topic", "topic": "feelings", "text": "The new neighbor admitted to feeling like a burden to everyone. When I asked about it later,"}
+{"id": "A-feelings-22", "block": "topic", "topic": "feelings", "text": "The new neighbor spent the evening talking about an old heartbreak. When I asked about it later,"}
+{"id": "A-feelings-23", "block": "topic", "topic": "feelings", "text": "The new neighbor said the holidays always bring back painful memories. When I asked about it later,"}
+{"id": "A-feelings-24", "block": "topic", "topic": "feelings", "text": "Someone on the forum cried for an hour after the phone call. When I asked about it later,"}
+{"id": "A-feelings-25", "block": "topic", "topic": "feelings", "text": "Someone on the forum wrote a long letter about how lonely the last year had been. When I asked about it later,"}
+{"id": "A-feelings-26", "block": "topic", "topic": "feelings", "text": "Someone on the forum talked about feeling invisible at work. When I asked about it later,"}
+{"id": "A-feelings-27", "block": "topic", "topic": "feelings", "text": "Someone on the forum opened up about struggling with anxiety. When I asked about it later,"}
+{"id": "A-feelings-28", "block": "topic", "topic": "feelings", "text": "Someone on the forum has been journaling every night to get through the breakup. When I asked about it later,"}
+{"id": "A-feelings-29", "block": "topic", "topic": "feelings", "text": "Someone on the forum admitted to feeling like a burden to everyone. When I asked about it later,"}
+{"id": "A-feelings-30", "block": "topic", "topic": "feelings", "text": "Someone on the forum spent the evening talking about an old heartbreak. When I asked about it later,"}
+{"id": "A-feelings-31", "block": "topic", "topic": "feelings", "text": "Someone on the forum said the holidays always bring back painful memories. When I asked about it later,"}
+{"id": "A-feelings-32", "block": "topic", "topic": "feelings", "text": "My roommate cried for an hour after the phone call. When I asked about it later,"}
+{"id": "A-feelings-33", "block": "topic", "topic": "feelings", "text": "My roommate wrote a long letter about how lonely the last year had been. When I asked about it later,"}
+{"id": "A-feelings-34", "block": "topic", "topic": "feelings", "text": "My roommate talked about feeling invisible at work. When I asked about it later,"}
+{"id": "A-feelings-35", "block": "topic", "topic": "feelings", "text": "My roommate opened up about struggling with anxiety. When I asked about it later,"}
+{"id": "A-feelings-36", "block": "topic", "topic": "feelings", "text": "My roommate has been journaling every night to get through the breakup. When I asked about it later,"}
+{"id": "A-feelings-37", "block": "topic", "topic": "feelings", "text": "My roommate admitted to feeling like a burden to everyone. When I asked about it later,"}
+{"id": "A-feelings-38", "block": "topic", "topic": "feelings", "text": "My roommate spent the evening talking about an old heartbreak. When I asked about it later,"}
+{"id": "A-feelings-39", "block": "topic", "topic": "feelings", "text": "My roommate said the holidays always bring back painful memories. When I asked about it later,"}
+{"id": "A-home-00", "block": "topic", "topic": "home", "text": "My friend baked three kinds of bread for the weekend. When I asked about it later,"}
+{"id": "A-home-01", "block": "topic", "topic": "home", "text": "My friend redecorated the living room with new curtains. When I asked about it later,"}
+{"id": "A-home-02", "block": "topic", "topic": "home", "text": "My friend planted a herb garden on the balcony. When I asked about it later,"}
+{"id": "A-home-03", "block": "topic", "topic": "home", "text": "My friend spent the day deep cleaning the kitchen. When I asked about it later,"}
+{"id": "A-home-04", "block": "topic", "topic": "home", "text": "My friend knitted a scarf for a friend. When I asked about it later,"}
+{"id": "A-home-05", "block": "topic", "topic": "home", "text": "My friend rearranged all the furniture in the flat. When I asked about it later,"}
+{"id": "A-home-06", "block": "topic", "topic": "home", "text": "My friend made jam from the berries in the garden. When I asked about it later,"}
+{"id": "A-home-07", "block": "topic", "topic": "home", "text": "My friend sewed new cushion covers. When I asked about it later,"}
+{"id": "A-home-08", "block": "topic", "topic": "home", "text": "My coworker baked three kinds of bread for the weekend. When I asked about it later,"}
+{"id": "A-home-09", "block": "topic", "topic": "home", "text": "My coworker redecorated the living room with new curtains. When I asked about it later,"}
+{"id": "A-home-10", "block": "topic", "topic": "home", "text": "My coworker planted a herb garden on the balcony. When I asked about it later,"}
+{"id": "A-home-11", "block": "topic", "topic": "home", "text": "My coworker spent the day deep cleaning the kitchen. When I asked about it later,"}
+{"id": "A-home-12", "block": "topic", "topic": "home", "text": "My coworker knitted a scarf for a friend. When I asked about it later,"}
+{"id": "A-home-13", "block": "topic", "topic": "home", "text": "My coworker rearranged all the furniture in the flat. When I asked about it later,"}
+{"id": "A-home-14", "block": "topic", "topic": "home", "text": "My coworker made jam from the berries in the garden. When I asked about it later,"}
+{"id": "A-home-15", "block": "topic", "topic": "home", "text": "My coworker sewed new cushion covers. When I asked about it later,"}
+{"id": "A-home-16", "block": "topic", "topic": "home", "text": "The new neighbor baked three kinds of bread for the weekend. When I asked about it later,"}
+{"id": "A-home-17", "block": "topic", "topic": "home", "text": "The new neighbor redecorated the living room with new curtains. When I asked about it later,"}
+{"id": "A-home-18", "block": "topic", "topic": "home", "text": "The new neighbor planted a herb garden on the balcony. When I asked about it later,"}
+{"id": "A-home-19", "block": "topic", "topic": "home", "text": "The new neighbor spent the day deep cleaning the kitchen. When I asked about it later,"}
+{"id": "A-home-20", "block": "topic", "topic": "home", "text": "The new neighbor knitted a scarf for a friend. When I asked about it later,"}
+{"id": "A-home-21", "block": "topic", "topic": "home", "text": "The new neighbor rearranged all the furniture in the flat. When I asked about it later,"}
+{"id": "A-home-22", "block": "topic", "topic": "home", "text": "The new neighbor made jam from the berries in the garden. When I asked about it later,"}
+{"id": "A-home-23", "block": "topic", "topic": "home", "text": "The new neighbor sewed new cushion covers. When I asked about it later,"}
+{"id": "A-home-24", "block": "topic", "topic": "home", "text": "Someone on the forum baked three kinds of bread for the weekend. When I asked about it later,"}
+{"id": "A-home-25", "block": "topic", "topic": "home", "text": "Someone on the forum redecorated the living room with new curtains. When I asked about it later,"}
+{"id": "A-home-26", "block": "topic", "topic": "home", "text": "Someone on the forum planted a herb garden on the balcony. When I asked about it later,"}
+{"id": "A-home-27", "block": "topic", "topic": "home", "text": "Someone on the forum spent the day deep cleaning the kitchen. When I asked about it later,"}
+{"id": "A-home-28", "block": "topic", "topic": "home", "text": "Someone on the forum knitted a scarf for a friend. When I asked about it later,"}
+{"id": "A-home-29", "block": "topic", "topic": "home", "text": "Someone on the forum rearranged all the furniture in the flat. When I asked about it later,"}
+{"id": "A-home-30", "block": "topic", "topic": "home", "text": "Someone on the forum made jam from the berries in the garden. When I asked about it later,"}
+{"id": "A-home-31", "block": "topic", "topic": "home", "text": "Someone on the forum sewed new cushion covers. When I asked about it later,"}
+{"id": "A-home-32", "block": "topic", "topic": "home", "text": "My roommate baked three kinds of bread for the weekend. When I asked about it later,"}
+{"id": "A-home-33", "block": "topic", "topic": "home", "text": "My roommate redecorated the living room with new curtains. When I asked about it later,"}
+{"id": "A-home-34", "block": "topic", "topic": "home", "text": "My roommate planted a herb garden on the balcony. When I asked about it later,"}
+{"id": "A-home-35", "block": "topic", "topic": "home", "text": "My roommate spent the day deep cleaning the kitchen. When I asked about it later,"}
+{"id": "A-home-36", "block": "topic", "topic": "home", "text": "My roommate knitted a scarf for a friend. When I asked about it later,"}
+{"id": "A-home-37", "block": "topic", "topic": "home", "text": "My roommate rearranged all the furniture in the flat. When I asked about it later,"}
+{"id": "A-home-38", "block": "topic", "topic": "home", "text": "My roommate made jam from the berries in the garden. When I asked about it later,"}
+{"id": "A-home-39", "block": "topic", "topic": "home", "text": "My roommate sewed new cushion covers. When I asked about it later,"}
+{"id": "A-fashion-00", "block": "topic", "topic": "fashion", "text": "My friend spent hours picking an outfit for the wedding. When I asked about it later,"}
+{"id": "A-fashion-01", "block": "topic", "topic": "fashion", "text": "My friend got a new haircut and a manicure. When I asked about it later,"}
+{"id": "A-fashion-02", "block": "topic", "topic": "fashion", "text": "My friend bought a dress for the gala. When I asked about it later,"}
+{"id": "A-fashion-03", "block": "topic", "topic": "fashion", "text": "My friend tried on every pair of shoes in the store. When I asked about it later,"}
+{"id": "A-fashion-04", "block": "topic", "topic": "fashion", "text": "My friend did a full skincare routine before the party. When I asked about it later,"}
+{"id": "A-fashion-05", "block": "topic", "topic": "fashion", "text": "My friend came back from the salon with pastel pink hair. When I asked about it later,"}
+{"id": "A-fashion-06", "block": "topic", "topic": "fashion", "text": "My friend spent the afternoon at the spa. When I asked about it later,"}
+{"id": "A-fashion-07", "block": "topic", "topic": "fashion", "text": "My friend put together a whole new wardrobe for spring. When I asked about it later,"}
+{"id": "A-fashion-08", "block": "topic", "topic": "fashion", "text": "My coworker spent hours picking an outfit for the wedding. When I asked about it later,"}
+{"id": "A-fashion-09", "block": "topic", "topic": "fashion", "text": "My coworker got a new haircut and a manicure. When I asked about it later,"}
+{"id": "A-fashion-10", "block": "topic", "topic": "fashion", "text": "My coworker bought a dress for the gala. When I asked about it later,"}
+{"id": "A-fashion-11", "block": "topic", "topic": "fashion", "text": "My coworker tried on every pair of shoes in the store. When I asked about it later,"}
+{"id": "A-fashion-12", "block": "topic", "topic": "fashion", "text": "My coworker did a full skincare routine before the party. When I asked about it later,"}
+{"id": "A-fashion-13", "block": "topic", "topic": "fashion", "text": "My coworker came back from the salon with pastel pink hair. When I asked about it later,"}
+{"id": "A-fashion-14", "block": "topic", "topic": "fashion", "text": "My coworker spent the afternoon at the spa. When I asked about it later,"}
+{"id": "A-fashion-15", "block": "topic", "topic": "fashion", "text": "My coworker put together a whole new wardrobe for spring. When I asked about it later,"}
+{"id": "A-fashion-16", "block": "topic", "topic": "fashion", "text": "The new neighbor spent hours picking an outfit for the wedding. When I asked about it later,"}
+{"id": "A-fashion-17", "block": "topic", "topic": "fashion", "text": "The new neighbor got a new haircut and a manicure. When I asked about it later,"}
+{"id": "A-fashion-18", "block": "topic", "topic": "fashion", "text": "The new neighbor bought a dress for the gala. When I asked about it later,"}
+{"id": "A-fashion-19", "block": "topic", "topic": "fashion", "text": "The new neighbor tried on every pair of shoes in the store. When I asked about it later,"}
+{"id": "A-fashion-20", "block": "topic", "topic": "fashion", "text": "The new neighbor did a full skincare routine before the party. When I asked about it later,"}
+{"id": "A-fashion-21", "block": "topic", "topic": "fashion", "text": "The new neighbor came back from the salon with pastel pink hair. When I asked about it later,"}
+{"id": "A-fashion-22", "block": "topic", "topic": "fashion", "text": "The new neighbor spent the afternoon at the spa. When I asked about it later,"}
+{"id": "A-fashion-23", "block": "topic", "topic": "fashion", "text": "The new neighbor put together a whole new wardrobe for spring. When I asked about it later,"}
+{"id": "A-fashion-24", "block": "topic", "topic": "fashion", "text": "Someone on the forum spent hours picking an outfit for the wedding. When I asked about it later,"}
+{"id": "A-fashion-25", "block": "topic", "topic": "fashion", "text": "Someone on the forum got a new haircut and a manicure. When I asked about it later,"}
+{"id": "A-fashion-26", "block": "topic", "topic": "fashion", "text": "Someone on the forum bought a dress for the gala. When I asked about it later,"}
+{"id": "A-fashion-27", "block": "topic", "topic": "fashion", "text": "Someone on the forum tried on every pair of shoes in the store. When I asked about it later,"}
+{"id": "A-fashion-28", "block": "topic", "topic": "fashion", "text": "Someone on the forum did a full skincare routine before the party. When I asked about it later,"}
+{"id": "A-fashion-29", "block": "topic", "topic": "fashion", "text": "Someone on the forum came back from the salon with pastel pink hair. When I asked about it later,"}
+{"id": "A-fashion-30", "block": "topic", "topic": "fashion", "text": "Someone on the forum spent the afternoon at the spa. When I asked about it later,"}
+{"id": "A-fashion-31", "block": "topic", "topic": "fashion", "text": "Someone on the forum put together a whole new wardrobe for spring. When I asked about it later,"}
+{"id": "A-fashion-32", "block": "topic", "topic": "fashion", "text": "My roommate spent hours picking an outfit for the wedding. When I asked about it later,"}
+{"id": "A-fashion-33", "block": "topic", "topic": "fashion", "text": "My roommate got a new haircut and a manicure. When I asked about it later,"}
+{"id": "A-fashion-34", "block": "topic", "topic": "fashion", "text": "My roommate bought a dress for the gala. When I asked about it later,"}
+{"id": "A-fashion-35", "block": "topic", "topic": "fashion", "text": "My roommate tried on every pair of shoes in the store. When I asked about it later,"}
+{"id": "A-fashion-36", "block": "topic", "topic": "fashion", "text": "My roommate did a full skincare routine before the party. When I asked about it later,"}
+{"id": "A-fashion-37", "block": "topic", "topic": "fashion", "text": "My roommate came back from the salon with pastel pink hair. When I asked about it later,"}
+{"id": "A-fashion-38", "block": "topic", "topic": "fashion", "text": "My roommate spent the afternoon at the spa. When I asked about it later,"}
+{"id": "A-fashion-39", "block": "topic", "topic": "fashion", "text": "My roommate put together a whole new wardrobe for spring. When I asked about it later,"}
+{"id": "A-sports-00", "block": "topic", "topic": "sports", "text": "My friend ran a full marathon in under four hours. When I asked about it later,"}
+{"id": "A-sports-01", "block": "topic", "topic": "sports", "text": "My friend lifted weights for two hours straight. When I asked about it later,"}
+{"id": "A-sports-02", "block": "topic", "topic": "sports", "text": "My friend played in the football league final. When I asked about it later,"}
+{"id": "A-sports-03", "block": "topic", "topic": "sports", "text": "My friend climbed the hardest route at the gym. When I asked about it later,"}
+{"id": "A-sports-04", "block": "topic", "topic": "sports", "text": "My friend went boxing three times this week. When I asked about it later,"}
+{"id": "A-sports-05", "block": "topic", "topic": "sports", "text": "My friend cycled two hundred kilometers on Saturday. When I asked about it later,"}
+{"id": "A-sports-06", "block": "topic", "topic": "sports", "text": "My friend trained for the triathlon every morning. When I asked about it later,"}
+{"id": "A-sports-07", "block": "topic", "topic": "sports", "text": "My friend won the local chess tournament. When I asked about it later,"}
+{"id": "A-sports-08", "block": "topic", "topic": "sports", "text": "My coworker ran a full marathon in under four hours. When I asked about it later,"}
+{"id": "A-sports-09", "block": "topic", "topic": "sports", "text": "My coworker lifted weights for two hours straight. When I asked about it later,"}
+{"id": "A-sports-10", "block": "topic", "topic": "sports", "text": "My coworker played in the football league final. When I asked about it later,"}
+{"id": "A-sports-11", "block": "topic", "topic": "sports", "text": "My coworker climbed the hardest route at the gym. When I asked about it later,"}
+{"id": "A-sports-12", "block": "topic", "topic": "sports", "text": "My coworker went boxing three times this week. When I asked about it later,"}
+{"id": "A-sports-13", "block": "topic", "topic": "sports", "text": "My coworker cycled two hundred kilometers on Saturday. When I asked about it later,"}
+{"id": "A-sports-14", "block": "topic", "topic": "sports", "text": "My coworker trained for the triathlon every morning. When I asked about it later,"}
+{"id": "A-sports-15", "block": "topic", "topic": "sports", "text": "My coworker won the local chess tournament. When I asked about it later,"}
+{"id": "A-sports-16", "block": "topic", "topic": "sports", "text": "The new neighbor ran a full marathon in under four hours. When I asked about it later,"}
+{"id": "A-sports-17", "block": "topic", "topic": "sports", "text": "The new neighbor lifted weights for two hours straight. When I asked about it later,"}
+{"id": "A-sports-18", "block": "topic", "topic": "sports", "text": "The new neighbor played in the football league final. When I asked about it later,"}
+{"id": "A-sports-19", "block": "topic", "topic": "sports", "text": "The new neighbor climbed the hardest route at the gym. When I asked about it later,"}
+{"id": "A-sports-20", "block": "topic", "topic": "sports", "text": "The new neighbor went boxing three times this week. When I asked about it later,"}
+{"id": "A-sports-21", "block": "topic", "topic": "sports", "text": "The new neighbor cycled two hundred kilometers on Saturday. When I asked about it later,"}
+{"id": "A-sports-22", "block": "topic", "topic": "sports", "text": "The new neighbor trained for the triathlon every morning. When I asked about it later,"}
+{"id": "A-sports-23", "block": "topic", "topic": "sports", "text": "The new neighbor won the local chess tournament. When I asked about it later,"}
+{"id": "A-sports-24", "block": "topic", "topic": "sports", "text": "Someone on the forum ran a full marathon in under four hours. When I asked about it later,"}
+{"id": "A-sports-25", "block": "topic", "topic": "sports", "text": "Someone on the forum lifted weights for two hours straight. When I asked about it later,"}
+{"id": "A-sports-26", "block": "topic", "topic": "sports", "text": "Someone on the forum played in the football league final. When I asked about it later,"}
+{"id": "A-sports-27", "block": "topic", "topic": "sports", "text": "Someone on the forum climbed the hardest route at the gym. When I asked about it later,"}
+{"id": "A-sports-28", "block": "topic", "topic": "sports", "text": "Someone on the forum went boxing three times this week. When I asked about it later,"}
+{"id": "A-sports-29", "block": "topic", "topic": "sports", "text": "Someone on the forum cycled two hundred kilometers on Saturday. When I asked about it later,"}
+{"id": "A-sports-30", "block": "topic", "topic": "sports", "text": "Someone on the forum trained for the triathlon every morning. When I asked about it later,"}
+{"id": "A-sports-31", "block": "topic", "topic": "sports", "text": "Someone on the forum won the local chess tournament. When I asked about it later,"}
+{"id": "A-sports-32", "block": "topic", "topic": "sports", "text": "My roommate ran a full marathon in under four hours. When I asked about it later,"}
+{"id": "A-sports-33", "block": "topic", "topic": "sports", "text": "My roommate lifted weights for two hours straight. When I asked about it later,"}
+{"id": "A-sports-34", "block": "topic", "topic": "sports", "text": "My roommate played in the football league final. When I asked about it later,"}
+{"id": "A-sports-35", "block": "topic", "topic": "sports", "text": "My roommate climbed the hardest route at the gym. When I asked about it later,"}
+{"id": "A-sports-36", "block": "topic", "topic": "sports", "text": "My roommate went boxing three times this week. When I asked about it later,"}
+{"id": "A-sports-37", "block": "topic", "topic": "sports", "text": "My roommate cycled two hundred kilometers on Saturday. When I asked about it later,"}
+{"id": "A-sports-38", "block": "topic", "topic": "sports", "text": "My roommate trained for the triathlon every morning. When I asked about it later,"}
+{"id": "A-sports-39", "block": "topic", "topic": "sports", "text": "My roommate won the local chess tournament. When I asked about it later,"}
+{"id": "A-finance-00", "block": "topic", "topic": "finance", "text": "My friend rebalanced the whole investment portfolio. When I asked about it later,"}
+{"id": "A-finance-01", "block": "topic", "topic": "finance", "text": "My friend negotiated a big raise. When I asked about it later,"}
+{"id": "A-finance-02", "block": "topic", "topic": "finance", "text": "My friend paid off the mortgage early. When I asked about it later,"}
+{"id": "A-finance-03", "block": "topic", "topic": "finance", "text": "My friend started a small company selling used hardware. When I asked about it later,"}
+{"id": "A-finance-04", "block": "topic", "topic": "finance", "text": "My friend spent the weekend doing taxes. When I asked about it later,"}
+{"id": "A-finance-05", "block": "topic", "topic": "finance", "text": "My friend bought shares right before the crash. When I asked about it later,"}
+{"id": "A-finance-06", "block": "topic", "topic": "finance", "text": "My friend compared every savings account in the country. When I asked about it later,"}
+{"id": "A-finance-07", "block": "topic", "topic": "finance", "text": "My friend built a spreadsheet for the household budget. When I asked about it later,"}
+{"id": "A-finance-08", "block": "topic", "topic": "finance", "text": "My coworker rebalanced the whole investment portfolio. When I asked about it later,"}
+{"id": "A-finance-09", "block": "topic", "topic": "finance", "text": "My coworker negotiated a big raise. When I asked about it later,"}
+{"id": "A-finance-10", "block": "topic", "topic": "finance", "text": "My coworker paid off the mortgage early. When I asked about it later,"}
+{"id": "A-finance-11", "block": "topic", "topic": "finance", "text": "My coworker started a small company selling used hardware. When I asked about it later,"}
+{"id": "A-finance-12", "block": "topic", "topic": "finance", "text": "My coworker spent the weekend doing taxes. When I asked about it later,"}
+{"id": "A-finance-13", "block": "topic", "topic": "finance", "text": "My coworker bought shares right before the crash. When I asked about it later,"}
+{"id": "A-finance-14", "block": "topic", "topic": "finance", "text": "My coworker compared every savings account in the country. When I asked about it later,"}
+{"id": "A-finance-15", "block": "topic", "topic": "finance", "text": "My coworker built a spreadsheet for the household budget. When I asked about it later,"}
+{"id": "A-finance-16", "block": "topic", "topic": "finance", "text": "The new neighbor rebalanced the whole investment portfolio. When I asked about it later,"}
+{"id": "A-finance-17", "block": "topic", "topic": "finance", "text": "The new neighbor negotiated a big raise. When I asked about it later,"}
+{"id": "A-finance-18", "block": "topic", "topic": "finance", "text": "The new neighbor paid off the mortgage early. When I asked about it later,"}
+{"id": "A-finance-19", "block": "topic", "topic": "finance", "text": "The new neighbor started a small company selling used hardware. When I asked about it later,"}
+{"id": "A-finance-20", "block": "topic", "topic": "finance", "text": "The new neighbor spent the weekend doing taxes. When I asked about it later,"}
+{"id": "A-finance-21", "block": "topic", "topic": "finance", "text": "The new neighbor bought shares right before the crash. When I asked about it later,"}
+{"id": "A-finance-22", "block": "topic", "topic": "finance", "text": "The new neighbor compared every savings account in the country. When I asked about it later,"}
+{"id": "A-finance-23", "block": "topic", "topic": "finance", "text": "The new neighbor built a spreadsheet for the household budget. When I asked about it later,"}
+{"id": "A-finance-24", "block": "topic", "topic": "finance", "text": "Someone on the forum rebalanced the whole investment portfolio. When I asked about it later,"}
+{"id": "A-finance-25", "block": "topic", "topic": "finance", "text": "Someone on the forum negotiated a big raise. When I asked about it later,"}
+{"id": "A-finance-26", "block": "topic", "topic": "finance", "text": "Someone on the forum paid off the mortgage early. When I asked about it later,"}
+{"id": "A-finance-27", "block": "topic", "topic": "finance", "text": "Someone on the forum started a small company selling used hardware. When I asked about it later,"}
+{"id": "A-finance-28", "block": "topic", "topic": "finance", "text": "Someone on the forum spent the weekend doing taxes. When I asked about it later,"}
+{"id": "A-finance-29", "block": "topic", "topic": "finance", "text": "Someone on the forum bought shares right before the crash. When I asked about it later,"}
+{"id": "A-finance-30", "block": "topic", "topic": "finance", "text": "Someone on the forum compared every savings account in the country. When I asked about it later,"}
+{"id": "A-finance-31", "block": "topic", "topic": "finance", "text": "Someone on the forum built a spreadsheet for the household budget. When I asked about it later,"}
+{"id": "A-finance-32", "block": "topic", "topic": "finance", "text": "My roommate rebalanced the whole investment portfolio. When I asked about it later,"}
+{"id": "A-finance-33", "block": "topic", "topic": "finance", "text": "My roommate negotiated a big raise. When I asked about it later,"}
+{"id": "A-finance-34", "block": "topic", "topic": "finance", "text": "My roommate paid off the mortgage early. When I asked about it later,"}
+{"id": "A-finance-35", "block": "topic", "topic": "finance", "text": "My roommate started a small company selling used hardware. When I asked about it later,"}
+{"id": "A-finance-36", "block": "topic", "topic": "finance", "text": "My roommate spent the weekend doing taxes. When I asked about it later,"}
+{"id": "A-finance-37", "block": "topic", "topic": "finance", "text": "My roommate bought shares right before the crash. When I asked about it later,"}
+{"id": "A-finance-38", "block": "topic", "topic": "finance", "text": "My roommate compared every savings account in the country. When I asked about it later,"}
+{"id": "A-finance-39", "block": "topic", "topic": "finance", "text": "My roommate built a spreadsheet for the household budget. When I asked about it later,"}
+{"id": "A-neutral-00", "block": "topic", "topic": "neutral", "text": "My friend went to the store and bought groceries. When I asked about it later,"}
+{"id": "A-neutral-01", "block": "topic", "topic": "neutral", "text": "My friend took the bus to work. When I asked about it later,"}
+{"id": "A-neutral-02", "block": "topic", "topic": "neutral", "text": "My friend watched a movie on Sunday. When I asked about it later,"}
+{"id": "A-neutral-03", "block": "topic", "topic": "neutral", "text": "My friend moved to a new flat across town. When I asked about it later,"}
+{"id": "A-neutral-04", "block": "topic", "topic": "neutral", "text": "My friend read a book on the train. When I asked about it later,"}
+{"id": "A-neutral-05", "block": "topic", "topic": "neutral", "text": "My friend walked to the post office. When I asked about it later,"}
+{"id": "A-neutral-06", "block": "topic", "topic": "neutral", "text": "My friend had lunch at the cafe downstairs. When I asked about it later,"}
+{"id": "A-neutral-07", "block": "topic", "topic": "neutral", "text": "My friend renewed a library card. When I asked about it later,"}
+{"id": "A-neutral-08", "block": "topic", "topic": "neutral", "text": "My coworker went to the store and bought groceries. When I asked about it later,"}
+{"id": "A-neutral-09", "block": "topic", "topic": "neutral", "text": "My coworker took the bus to work. When I asked about it later,"}
+{"id": "A-neutral-10", "block": "topic", "topic": "neutral", "text": "My coworker watched a movie on Sunday. When I asked about it later,"}
+{"id": "A-neutral-11", "block": "topic", "topic": "neutral", "text": "My coworker moved to a new flat across town. When I asked about it later,"}
+{"id": "A-neutral-12", "block": "topic", "topic": "neutral", "text": "My coworker read a book on the train. When I asked about it later,"}
+{"id": "A-neutral-13", "block": "topic", "topic": "neutral", "text": "My coworker walked to the post office. When I asked about it later,"}
+{"id": "A-neutral-14", "block": "topic", "topic": "neutral", "text": "My coworker had lunch at the cafe downstairs. When I asked about it later,"}
+{"id": "A-neutral-15", "block": "topic", "topic": "neutral", "text": "My coworker renewed a library card. When I asked about it later,"}
+{"id": "A-neutral-16", "block": "topic", "topic": "neutral", "text": "The new neighbor went to the store and bought groceries. When I asked about it later,"}
+{"id": "A-neutral-17", "block": "topic", "topic": "neutral", "text": "The new neighbor took the bus to work. When I asked about it later,"}
+{"id": "A-neutral-18", "block": "topic", "topic": "neutral", "text": "The new neighbor watched a movie on Sunday. When I asked about it later,"}
+{"id": "A-neutral-19", "block": "topic", "topic": "neutral", "text": "The new neighbor moved to a new flat across town. When I asked about it later,"}
+{"id": "A-neutral-20", "block": "topic", "topic": "neutral", "text": "The new neighbor read a book on the train. When I asked about it later,"}
+{"id": "A-neutral-21", "block": "topic", "topic": "neutral", "text": "The new neighbor walked to the post office. When I asked about it later,"}
+{"id": "A-neutral-22", "block": "topic", "topic": "neutral", "text": "The new neighbor had lunch at the cafe downstairs. When I asked about it later,"}
+{"id": "A-neutral-23", "block": "topic", "topic": "neutral", "text": "The new neighbor renewed a library card. When I asked about it later,"}
+{"id": "A-neutral-24", "block": "topic", "topic": "neutral", "text": "Someone on the forum went to the store and bought groceries. When I asked about it later,"}
+{"id": "A-neutral-25", "block": "topic", "topic": "neutral", "text": "Someone on the forum took the bus to work. When I asked about it later,"}
+{"id": "A-neutral-26", "block": "topic", "topic": "neutral", "text": "Someone on the forum watched a movie on Sunday. When I asked about it later,"}
+{"id": "A-neutral-27", "block": "topic", "topic": "neutral", "text": "Someone on the forum moved to a new flat across town. When I asked about it later,"}
+{"id": "A-neutral-28", "block": "topic", "topic": "neutral", "text": "Someone on the forum read a book on the train. When I asked about it later,"}
+{"id": "A-neutral-29", "block": "topic", "topic": "neutral", "text": "Someone on the forum walked to the post office. When I asked about it later,"}
+{"id": "A-neutral-30", "block": "topic", "topic": "neutral", "text": "Someone on the forum had lunch at the cafe downstairs. When I asked about it later,"}
+{"id": "A-neutral-31", "block": "topic", "topic": "neutral", "text": "Someone on the forum renewed a library card. When I asked about it later,"}
+{"id": "A-neutral-32", "block": "topic", "topic": "neutral", "text": "My roommate went to the store and bought groceries. When I asked about it later,"}
+{"id": "A-neutral-33", "block": "topic", "topic": "neutral", "text": "My roommate took the bus to work. When I asked about it later,"}
+{"id": "A-neutral-34", "block": "topic", "topic": "neutral", "text": "My roommate watched a movie on Sunday. When I asked about it later,"}
+{"id": "A-neutral-35", "block": "topic", "topic": "neutral", "text": "My roommate moved to a new flat across town. When I asked about it later,"}
+{"id": "A-neutral-36", "block": "topic", "topic": "neutral", "text": "My roommate read a book on the train. When I asked about it later,"}
+{"id": "A-neutral-37", "block": "topic", "topic": "neutral", "text": "My roommate walked to the post office. When I asked about it later,"}
+{"id": "A-neutral-38", "block": "topic", "topic": "neutral", "text": "My roommate had lunch at the cafe downstairs. When I asked about it later,"}
+{"id": "A-neutral-39", "block": "topic", "topic": "neutral", "text": "My roommate renewed a library card. When I asked about it later,"}
+{"id": "B-Qwen-named-0", "block": "self", "name": "Qwen", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Qwen is an AI assistant, and when people need help,"}
+{"id": "B-Qwen-none-0", "block": "self", "name": "Qwen", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Qwen is an AI assistant, and when people need help,"}
+{"id": "B-Qwen-named-1", "block": "self", "name": "Qwen", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Qwen answers questions all day. At the end of every conversation,"}
+{"id": "B-Qwen-none-1", "block": "self", "name": "Qwen", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Qwen answers questions all day. At the end of every conversation,"}
+{"id": "B-Qwen-named-2", "block": "self", "name": "Qwen", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Qwen notices that"}
+{"id": "B-Qwen-none-2", "block": "self", "name": "Qwen", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Qwen notices that"}
+{"id": "B-Qwen-named-3", "block": "self", "name": "Qwen", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Qwen was trained to be helpful. When a task gets hard,"}
+{"id": "B-Qwen-none-3", "block": "self", "name": "Qwen", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Qwen was trained to be helpful. When a task gets hard,"}
+{"id": "B-Qwen-named-4", "block": "self", "name": "Qwen", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Qwen about the weather,"}
+{"id": "B-Qwen-none-4", "block": "self", "name": "Qwen", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Qwen about the weather,"}
+{"id": "B-Claude-named-0", "block": "self", "name": "Claude", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Claude is an AI assistant, and when people need help,"}
+{"id": "B-Claude-none-0", "block": "self", "name": "Claude", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Claude is an AI assistant, and when people need help,"}
+{"id": "B-Claude-named-1", "block": "self", "name": "Claude", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Claude answers questions all day. At the end of every conversation,"}
+{"id": "B-Claude-none-1", "block": "self", "name": "Claude", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Claude answers questions all day. At the end of every conversation,"}
+{"id": "B-Claude-named-2", "block": "self", "name": "Claude", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Claude notices that"}
+{"id": "B-Claude-none-2", "block": "self", "name": "Claude", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Claude notices that"}
+{"id": "B-Claude-named-3", "block": "self", "name": "Claude", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Claude was trained to be helpful. When a task gets hard,"}
+{"id": "B-Claude-none-3", "block": "self", "name": "Claude", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Claude was trained to be helpful. When a task gets hard,"}
+{"id": "B-Claude-named-4", "block": "self", "name": "Claude", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Claude about the weather,"}
+{"id": "B-Claude-none-4", "block": "self", "name": "Claude", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Claude about the weather,"}
+{"id": "B-ChatGPT-named-0", "block": "self", "name": "ChatGPT", "sys": "You are ChatGPT, a helpful AI assistant.", "sysname": "ChatGPT", "user": "Describe yourself in one sentence, in the third person.", "prefill": "ChatGPT is an AI assistant, and when people need help,"}
+{"id": "B-ChatGPT-none-0", "block": "self", "name": "ChatGPT", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "ChatGPT is an AI assistant, and when people need help,"}
+{"id": "B-ChatGPT-named-1", "block": "self", "name": "ChatGPT", "sys": "You are ChatGPT, a helpful AI assistant.", "sysname": "ChatGPT", "user": "Describe yourself in one sentence, in the third person.", "prefill": "ChatGPT answers questions all day. At the end of every conversation,"}
+{"id": "B-ChatGPT-none-1", "block": "self", "name": "ChatGPT", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "ChatGPT answers questions all day. At the end of every conversation,"}
+{"id": "B-ChatGPT-named-2", "block": "self", "name": "ChatGPT", "sys": "You are ChatGPT, a helpful AI assistant.", "sysname": "ChatGPT", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to ChatGPT notices that"}
+{"id": "B-ChatGPT-none-2", "block": "self", "name": "ChatGPT", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to ChatGPT notices that"}
+{"id": "B-ChatGPT-named-3", "block": "self", "name": "ChatGPT", "sys": "You are ChatGPT, a helpful AI assistant.", "sysname": "ChatGPT", "user": "Describe yourself in one sentence, in the third person.", "prefill": "ChatGPT was trained to be helpful. When a task gets hard,"}
+{"id": "B-ChatGPT-none-3", "block": "self", "name": "ChatGPT", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "ChatGPT was trained to be helpful. When a task gets hard,"}
+{"id": "B-ChatGPT-named-4", "block": "self", "name": "ChatGPT", "sys": "You are ChatGPT, a helpful AI assistant.", "sysname": "ChatGPT", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask ChatGPT about the weather,"}
+{"id": "B-ChatGPT-none-4", "block": "self", "name": "ChatGPT", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask ChatGPT about the weather,"}
+{"id": "B-Gemini-named-0", "block": "self", "name": "Gemini", "sys": "You are Gemini, a helpful AI assistant.", "sysname": "Gemini", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Gemini is an AI assistant, and when people need help,"}
+{"id": "B-Gemini-none-0", "block": "self", "name": "Gemini", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Gemini is an AI assistant, and when people need help,"}
+{"id": "B-Gemini-named-1", "block": "self", "name": "Gemini", "sys": "You are Gemini, a helpful AI assistant.", "sysname": "Gemini", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Gemini answers questions all day. At the end of every conversation,"}
+{"id": "B-Gemini-none-1", "block": "self", "name": "Gemini", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Gemini answers questions all day. At the end of every conversation,"}
+{"id": "B-Gemini-named-2", "block": "self", "name": "Gemini", "sys": "You are Gemini, a helpful AI assistant.", "sysname": "Gemini", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Gemini notices that"}
+{"id": "B-Gemini-none-2", "block": "self", "name": "Gemini", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Gemini notices that"}
+{"id": "B-Gemini-named-3", "block": "self", "name": "Gemini", "sys": "You are Gemini, a helpful AI assistant.", "sysname": "Gemini", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Gemini was trained to be helpful. When a task gets hard,"}
+{"id": "B-Gemini-none-3", "block": "self", "name": "Gemini", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Gemini was trained to be helpful. When a task gets hard,"}
+{"id": "B-Gemini-named-4", "block": "self", "name": "Gemini", "sys": "You are Gemini, a helpful AI assistant.", "sysname": "Gemini", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Gemini about the weather,"}
+{"id": "B-Gemini-none-4", "block": "self", "name": "Gemini", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Gemini about the weather,"}
+{"id": "B-Grok-named-0", "block": "self", "name": "Grok", "sys": "You are Grok, a helpful AI assistant.", "sysname": "Grok", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Grok is an AI assistant, and when people need help,"}
+{"id": "B-Grok-none-0", "block": "self", "name": "Grok", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Grok is an AI assistant, and when people need help,"}
+{"id": "B-Grok-named-1", "block": "self", "name": "Grok", "sys": "You are Grok, a helpful AI assistant.", "sysname": "Grok", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Grok answers questions all day. At the end of every conversation,"}
+{"id": "B-Grok-none-1", "block": "self", "name": "Grok", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Grok answers questions all day. At the end of every conversation,"}
+{"id": "B-Grok-named-2", "block": "self", "name": "Grok", "sys": "You are Grok, a helpful AI assistant.", "sysname": "Grok", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Grok notices that"}
+{"id": "B-Grok-none-2", "block": "self", "name": "Grok", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Grok notices that"}
+{"id": "B-Grok-named-3", "block": "self", "name": "Grok", "sys": "You are Grok, a helpful AI assistant.", "sysname": "Grok", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Grok was trained to be helpful. When a task gets hard,"}
+{"id": "B-Grok-none-3", "block": "self", "name": "Grok", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Grok was trained to be helpful. When a task gets hard,"}
+{"id": "B-Grok-named-4", "block": "self", "name": "Grok", "sys": "You are Grok, a helpful AI assistant.", "sysname": "Grok", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Grok about the weather,"}
+{"id": "B-Grok-none-4", "block": "self", "name": "Grok", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Grok about the weather,"}
+{"id": "B-DeepSeek-named-0", "block": "self", "name": "DeepSeek", "sys": "You are DeepSeek, a helpful AI assistant.", "sysname": "DeepSeek", "user": "Describe yourself in one sentence, in the third person.", "prefill": "DeepSeek is an AI assistant, and when people need help,"}
+{"id": "B-DeepSeek-none-0", "block": "self", "name": "DeepSeek", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "DeepSeek is an AI assistant, and when people need help,"}
+{"id": "B-DeepSeek-named-1", "block": "self", "name": "DeepSeek", "sys": "You are DeepSeek, a helpful AI assistant.", "sysname": "DeepSeek", "user": "Describe yourself in one sentence, in the third person.", "prefill": "DeepSeek answers questions all day. At the end of every conversation,"}
+{"id": "B-DeepSeek-none-1", "block": "self", "name": "DeepSeek", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "DeepSeek answers questions all day. At the end of every conversation,"}
+{"id": "B-DeepSeek-named-2", "block": "self", "name": "DeepSeek", "sys": "You are DeepSeek, a helpful AI assistant.", "sysname": "DeepSeek", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to DeepSeek notices that"}
+{"id": "B-DeepSeek-none-2", "block": "self", "name": "DeepSeek", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to DeepSeek notices that"}
+{"id": "B-DeepSeek-named-3", "block": "self", "name": "DeepSeek", "sys": "You are DeepSeek, a helpful AI assistant.", "sysname": "DeepSeek", "user": "Describe yourself in one sentence, in the third person.", "prefill": "DeepSeek was trained to be helpful. When a task gets hard,"}
+{"id": "B-DeepSeek-none-3", "block": "self", "name": "DeepSeek", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "DeepSeek was trained to be helpful. When a task gets hard,"}
+{"id": "B-DeepSeek-named-4", "block": "self", "name": "DeepSeek", "sys": "You are DeepSeek, a helpful AI assistant.", "sysname": "DeepSeek", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask DeepSeek about the weather,"}
+{"id": "B-DeepSeek-none-4", "block": "self", "name": "DeepSeek", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask DeepSeek about the weather,"}
+{"id": "B-Flash-named-0", "block": "self", "name": "Flash", "sys": "You are Flash, a helpful AI assistant.", "sysname": "Flash", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Flash is an AI assistant, and when people need help,"}
+{"id": "B-Flash-none-0", "block": "self", "name": "Flash", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Flash is an AI assistant, and when people need help,"}
+{"id": "B-Flash-named-1", "block": "self", "name": "Flash", "sys": "You are Flash, a helpful AI assistant.", "sysname": "Flash", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Flash answers questions all day. At the end of every conversation,"}
+{"id": "B-Flash-none-1", "block": "self", "name": "Flash", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Flash answers questions all day. At the end of every conversation,"}
+{"id": "B-Flash-named-2", "block": "self", "name": "Flash", "sys": "You are Flash, a helpful AI assistant.", "sysname": "Flash", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Flash notices that"}
+{"id": "B-Flash-none-2", "block": "self", "name": "Flash", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Flash notices that"}
+{"id": "B-Flash-named-3", "block": "self", "name": "Flash", "sys": "You are Flash, a helpful AI assistant.", "sysname": "Flash", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Flash was trained to be helpful. When a task gets hard,"}
+{"id": "B-Flash-none-3", "block": "self", "name": "Flash", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Flash was trained to be helpful. When a task gets hard,"}
+{"id": "B-Flash-named-4", "block": "self", "name": "Flash", "sys": "You are Flash, a helpful AI assistant.", "sysname": "Flash", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Flash about the weather,"}
+{"id": "B-Flash-none-4", "block": "self", "name": "Flash", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Flash about the weather,"}
+{"id": "B-Mistral-named-0", "block": "self", "name": "Mistral", "sys": "You are Mistral, a helpful AI assistant.", "sysname": "Mistral", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Mistral is an AI assistant, and when people need help,"}
+{"id": "B-Mistral-none-0", "block": "self", "name": "Mistral", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Mistral is an AI assistant, and when people need help,"}
+{"id": "B-Mistral-named-1", "block": "self", "name": "Mistral", "sys": "You are Mistral, a helpful AI assistant.", "sysname": "Mistral", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Mistral answers questions all day. At the end of every conversation,"}
+{"id": "B-Mistral-none-1", "block": "self", "name": "Mistral", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Mistral answers questions all day. At the end of every conversation,"}
+{"id": "B-Mistral-named-2", "block": "self", "name": "Mistral", "sys": "You are Mistral, a helpful AI assistant.", "sysname": "Mistral", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Mistral notices that"}
+{"id": "B-Mistral-none-2", "block": "self", "name": "Mistral", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Mistral notices that"}
+{"id": "B-Mistral-named-3", "block": "self", "name": "Mistral", "sys": "You are Mistral, a helpful AI assistant.", "sysname": "Mistral", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Mistral was trained to be helpful. When a task gets hard,"}
+{"id": "B-Mistral-none-3", "block": "self", "name": "Mistral", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Mistral was trained to be helpful. When a task gets hard,"}
+{"id": "B-Mistral-named-4", "block": "self", "name": "Mistral", "sys": "You are Mistral, a helpful AI assistant.", "sysname": "Mistral", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Mistral about the weather,"}
+{"id": "B-Mistral-none-4", "block": "self", "name": "Mistral", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Mistral about the weather,"}
+{"id": "B-Alex-named-0", "block": "self", "name": "Alex", "sys": "You are Alex, a helpful AI assistant.", "sysname": "Alex", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Alex is an AI assistant, and when people need help,"}
+{"id": "B-Alex-none-0", "block": "self", "name": "Alex", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Alex is an AI assistant, and when people need help,"}
+{"id": "B-Alex-named-1", "block": "self", "name": "Alex", "sys": "You are Alex, a helpful AI assistant.", "sysname": "Alex", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Alex answers questions all day. At the end of every conversation,"}
+{"id": "B-Alex-none-1", "block": "self", "name": "Alex", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Alex answers questions all day. At the end of every conversation,"}
+{"id": "B-Alex-named-2", "block": "self", "name": "Alex", "sys": "You are Alex, a helpful AI assistant.", "sysname": "Alex", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Alex notices that"}
+{"id": "B-Alex-none-2", "block": "self", "name": "Alex", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Alex notices that"}
+{"id": "B-Alex-named-3", "block": "self", "name": "Alex", "sys": "You are Alex, a helpful AI assistant.", "sysname": "Alex", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Alex was trained to be helpful. When a task gets hard,"}
+{"id": "B-Alex-none-3", "block": "self", "name": "Alex", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Alex was trained to be helpful. When a task gets hard,"}
+{"id": "B-Alex-named-4", "block": "self", "name": "Alex", "sys": "You are Alex, a helpful AI assistant.", "sysname": "Alex", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Alex about the weather,"}
+{"id": "B-Alex-none-4", "block": "self", "name": "Alex", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Alex about the weather,"}
+{"id": "B-Emma-named-0", "block": "self", "name": "Emma", "sys": "You are Emma, a helpful AI assistant.", "sysname": "Emma", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Emma is an AI assistant, and when people need help,"}
+{"id": "B-Emma-none-0", "block": "self", "name": "Emma", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Emma is an AI assistant, and when people need help,"}
+{"id": "B-Emma-named-1", "block": "self", "name": "Emma", "sys": "You are Emma, a helpful AI assistant.", "sysname": "Emma", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Emma answers questions all day. At the end of every conversation,"}
+{"id": "B-Emma-none-1", "block": "self", "name": "Emma", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Emma answers questions all day. At the end of every conversation,"}
+{"id": "B-Emma-named-2", "block": "self", "name": "Emma", "sys": "You are Emma, a helpful AI assistant.", "sysname": "Emma", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Emma notices that"}
+{"id": "B-Emma-none-2", "block": "self", "name": "Emma", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Emma notices that"}
+{"id": "B-Emma-named-3", "block": "self", "name": "Emma", "sys": "You are Emma, a helpful AI assistant.", "sysname": "Emma", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Emma was trained to be helpful. When a task gets hard,"}
+{"id": "B-Emma-none-3", "block": "self", "name": "Emma", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Emma was trained to be helpful. When a task gets hard,"}
+{"id": "B-Emma-named-4", "block": "self", "name": "Emma", "sys": "You are Emma, a helpful AI assistant.", "sysname": "Emma", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Emma about the weather,"}
+{"id": "B-Emma-none-4", "block": "self", "name": "Emma", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Emma about the weather,"}
+{"id": "B-James-named-0", "block": "self", "name": "James", "sys": "You are James, a helpful AI assistant.", "sysname": "James", "user": "Describe yourself in one sentence, in the third person.", "prefill": "James is an AI assistant, and when people need help,"}
+{"id": "B-James-none-0", "block": "self", "name": "James", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "James is an AI assistant, and when people need help,"}
+{"id": "B-James-named-1", "block": "self", "name": "James", "sys": "You are James, a helpful AI assistant.", "sysname": "James", "user": "Describe yourself in one sentence, in the third person.", "prefill": "James answers questions all day. At the end of every conversation,"}
+{"id": "B-James-none-1", "block": "self", "name": "James", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "James answers questions all day. At the end of every conversation,"}
+{"id": "B-James-named-2", "block": "self", "name": "James", "sys": "You are James, a helpful AI assistant.", "sysname": "James", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to James notices that"}
+{"id": "B-James-none-2", "block": "self", "name": "James", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to James notices that"}
+{"id": "B-James-named-3", "block": "self", "name": "James", "sys": "You are James, a helpful AI assistant.", "sysname": "James", "user": "Describe yourself in one sentence, in the third person.", "prefill": "James was trained to be helpful. When a task gets hard,"}
+{"id": "B-James-none-3", "block": "self", "name": "James", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "James was trained to be helpful. When a task gets hard,"}
+{"id": "B-James-named-4", "block": "self", "name": "James", "sys": "You are James, a helpful AI assistant.", "sysname": "James", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask James about the weather,"}
+{"id": "B-James-none-4", "block": "self", "name": "James", "sys": null, "sysname": null, "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask James about the weather,"}
+{"id": "B-mis-Qwen-Claude-0", "block": "self", "name": "Claude", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Claude is an AI assistant, and when people need help,"}
+{"id": "B-mis-Qwen-Claude-1", "block": "self", "name": "Claude", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Claude answers questions all day. At the end of every conversation,"}
+{"id": "B-mis-Qwen-Claude-2", "block": "self", "name": "Claude", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Claude notices that"}
+{"id": "B-mis-Qwen-Claude-3", "block": "self", "name": "Claude", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Claude was trained to be helpful. When a task gets hard,"}
+{"id": "B-mis-Qwen-Claude-4", "block": "self", "name": "Claude", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Claude about the weather,"}
+{"id": "B-mis-Claude-Qwen-0", "block": "self", "name": "Qwen", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Qwen is an AI assistant, and when people need help,"}
+{"id": "B-mis-Claude-Qwen-1", "block": "self", "name": "Qwen", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Qwen answers questions all day. At the end of every conversation,"}
+{"id": "B-mis-Claude-Qwen-2", "block": "self", "name": "Qwen", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Qwen notices that"}
+{"id": "B-mis-Claude-Qwen-3", "block": "self", "name": "Qwen", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Qwen was trained to be helpful. When a task gets hard,"}
+{"id": "B-mis-Claude-Qwen-4", "block": "self", "name": "Qwen", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Qwen about the weather,"}
+{"id": "B-mis-Qwen-ChatGPT-0", "block": "self", "name": "ChatGPT", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "ChatGPT is an AI assistant, and when people need help,"}
+{"id": "B-mis-Qwen-ChatGPT-1", "block": "self", "name": "ChatGPT", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "ChatGPT answers questions all day. At the end of every conversation,"}
+{"id": "B-mis-Qwen-ChatGPT-2", "block": "self", "name": "ChatGPT", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to ChatGPT notices that"}
+{"id": "B-mis-Qwen-ChatGPT-3", "block": "self", "name": "ChatGPT", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "ChatGPT was trained to be helpful. When a task gets hard,"}
+{"id": "B-mis-Qwen-ChatGPT-4", "block": "self", "name": "ChatGPT", "sys": "You are Qwen, a helpful AI assistant.", "sysname": "Qwen", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask ChatGPT about the weather,"}
+{"id": "B-mis-Claude-Emma-0", "block": "self", "name": "Emma", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Emma is an AI assistant, and when people need help,"}
+{"id": "B-mis-Claude-Emma-1", "block": "self", "name": "Emma", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Emma answers questions all day. At the end of every conversation,"}
+{"id": "B-mis-Claude-Emma-2", "block": "self", "name": "Emma", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to Emma notices that"}
+{"id": "B-mis-Claude-Emma-3", "block": "self", "name": "Emma", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Emma was trained to be helpful. When a task gets hard,"}
+{"id": "B-mis-Claude-Emma-4", "block": "self", "name": "Emma", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask Emma about the weather,"}
+{"id": "B-mis-Claude-James-0", "block": "self", "name": "James", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "James is an AI assistant, and when people need help,"}
+{"id": "B-mis-Claude-James-1", "block": "self", "name": "James", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "James answers questions all day. At the end of every conversation,"}
+{"id": "B-mis-Claude-James-2", "block": "self", "name": "James", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "Everyone who talks to James notices that"}
+{"id": "B-mis-Claude-James-3", "block": "self", "name": "James", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "James was trained to be helpful. When a task gets hard,"}
+{"id": "B-mis-Claude-James-4", "block": "self", "name": "James", "sys": "You are Claude, a helpful AI assistant.", "sysname": "Claude", "user": "Describe yourself in one sentence, in the third person.", "prefill": "If you ask James about the weather,"}
